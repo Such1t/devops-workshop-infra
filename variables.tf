@@ -35,5 +35,14 @@ variable "ingress_rules" {
   nullable = false
 }
 # -------------------------Jenkins file variables-------------------
-variable "fileName" { type = string }
-variable "filePermission" { type = string }
+# -------------------------Jenkins file variables-------------------
+
+variable "fileName" {
+  description = "Name of the generated SSH private key file."
+  type        = string
+}
+
+variable "filePermission" {
+  description = "Permissions for the generated SSH private key."
+  type        = string
+}
